@@ -38,7 +38,7 @@ distributed or sold to third parties.
   本アプリのアクセス権をいつでも取り消せます。
 
 ## お問い合わせ / Contact
-運営者: Yuki Hosoya / hosoya51877@gmail.com
+運営者: Yuki  /desirexxes@gmail.com
 
 ## 変更 / Changes
 本ポリシーは予告なく変更される場合があります。
