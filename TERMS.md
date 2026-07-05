@@ -41,7 +41,7 @@ This tool is used solely for:
 - 運営者は各プラットフォームの利用規約を遵守する責任を負います。
 
 ## お問い合わせ / Contact
-運営者: Yuki Hosoya / hosoya51877@gmail.com
+運営者: Yuki / desirexxes@gmail.com
 
 ## 変更 / Changes
 本規約は予告なく変更される場合があります。
