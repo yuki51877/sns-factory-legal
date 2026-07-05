@@ -16,4 +16,4 @@ to the operator's own X (Twitter) account via the YouTube Data API and X API.
 - 第三者の個人データは収集・保存・共有しません。
 - APIの認証情報はローカルPC内にのみ保管されます。
 
-連絡先 / Contact: Yuki Hosoya — hosoya51877@gmail.com
+連絡先 / Contact: Yuki — desirexxes@gmail.com
